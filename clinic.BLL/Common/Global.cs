@@ -1,0 +1,1 @@
+﻿global using clinic.BLL.Service.abstraction;
